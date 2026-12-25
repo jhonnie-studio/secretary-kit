@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "defaultMode": "default",
+    "allow": [
+      "Read(./**)",
+      "Edit(./**)",
+      "WebSearch",
+      "WebFetch",
+      "mcp__plugin_telegram_telegram__reply",
+      "mcp__plugin_telegram_telegram__react",
+      "mcp__plugin_telegram_telegram__edit_message",
+      "mcp__plugin_telegram_telegram__download_attachment",
+      "Bash(date)",
+      "Bash(date *)",
+      "Read(~/.claude/channels/telegram/inbox/**)",
+      "Bash(zsh {{SEC_DIR}}/.kit/transcribe.sh *)",
+      "Bash(zsh {{SEC_DIR}}/.kit/speak.sh *)"
+    ],
+    "deny": [
+      "Bash(sudo *)",
+      "Bash(rm *)",
+      "Read(~/.ssh/**)",
+      "Read(~/Library/Keychains/**)",
+      "Read(~/.claude/channels/telegram/.env)",
+      "Read(~/.claude/channels/telegram/access.json)",
+      "Edit(~/.claude/channels/**)",
+      "Edit(~/.claude/settings.json)",
+      "Edit(~/Library/LaunchAgents/**)",
+      "Edit(./.claude/settings.json)",
+      "Edit(./.kit/**)"
+    ]
+  },
+  "enabledPlugins": {
+    "telegram@claude-plugins-official": true
+  }
+}
